@@ -1,0 +1,52 @@
+@font-face{font-family:DM;src:url(DMMono_400Regular.ttf);font-display:swap}
+#mode{font: .89rem DM,monospace;color:var(--accent);background:var(--panel);height:38px}
+#shell,.pc,#dock,.dosLabel,.retro .engLabel,.retro #theme,.retro header nav,.retro .art,.retro .visual:before,.retro .visual:after,.retro .location .cmd{display:none}
+.retro .dosLabel{display:inline}
+:root.retro{color-scheme:dark;--ink:#d9ffdf;--muted:#b5dabb;--paper:#041008;--panel:#0a2011;--accent:#76ff82;--edge:#39764a;--button:var(--accent);--label:var(--paper);--tint:#69ff8112;scroll-padding-bottom:100px}
+.retro body{padding-bottom:85px;background:radial-gradient(ellipse at 50% 0,#0c2213,transparent 65%),var(--paper)}
+.retro body,.retro :is(h1,h2,h3,.role,summary,button,input,.logo,.cmd,small,.location,kbd,.logo span){font-family:DM,monospace;font-weight:400}
+.retro body:after{content:"";inset:0;position:fixed;pointer-events:none;z-index:4;background:repeating-linear-gradient(transparent 0px 2px,#0002 2px 3px)}
+.retro main{background:none;border-block:3px double var(--edge)}
+.retro .pc{width:100%;display:block;image-rendering:pixelated;filter:drop-shadow(0 0 14px #54ff8020)}
+.retro .hero{padding:48px 0;gap:4%;grid-template-columns:49% 47%}
+.retro h1{font-size:clamp(3.6rem,6.6vw,6rem);text-transform:uppercase;letter-spacing:-.065em;line-height:1;text-shadow:3px 3px #296039,0 0 15px #79ff7833}
+.retro .role{font-size:clamp(1.35rem,2.2vw,2rem)}
+.retro .hero p{font-size:1rem;max-width:50ch}
+.retro :is(button,a,dialog,.icon,.map,#jump,#mode){border-radius:0}
+.retro .links{margin-top:22px}.retro .links a{font-weight:400;font-size:.97rem;padding:10px 14px}
+.retro #shell{display:flex;align-items:center;flex-wrap:wrap;margin-top:22px;border:1px solid var(--edge);padding:9px 12px;gap:8px;background:#020b04;color:var(--accent);max-width:490px}
+#history{width:100%;font-size:.94rem;color:var(--muted);white-space:pre-line;overflow-wrap:anywhere}#history:empty{display:none}
+#command{flex:1;min-width:0;background:none;color:var(--ink);border:0;outline:none;font-size:1rem}
+#command::placeholder{color:#87a48c}.retro #shell:focus-within{border-color:var(--accent)}
+#shell button{color:var(--accent);padding:3px 10px;background:var(--panel)}
+.retro h2{font-size:clamp(1.5rem,3vw,2.35rem);text-transform:uppercase;letter-spacing:-.045em}
+.retro h2:before{content:"C:\\>";letter-spacing:0;margin-right:.2em;font-size:1em}
+.retro #dock{position:fixed;bottom:0;left:0;right:0;z-index:3;display:flex;justify-content:center;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#041108;border-top:1px solid var(--accent)}
+#dock a{text-transform:uppercase;color:var(--accent);font-size:1.1rem;padding:6px 16px;border:1px solid var(--edge)}
+#dock a:is(:hover,[aria-current],:focus-visible),.retro #mode:hover{background:var(--accent);color:var(--paper)}
+@media(max-width:1050px){header{gap:16px}nav{gap:16px}#jump kbd{display:none}}
+@media(max-width:800px){.tools{gap:7px}#mode{padding:6px 8px;font-size:.81rem}#theme,#jump{padding:0 8px}.retro .hero{display:flex;flex-direction:column;align-items:stretch;padding:28px 0}.retro .visual{align-self:center;max-width:min(340px,30svh)}.retro h1{font-size:clamp(3rem,12vw,5rem);margin:14px 0 8px}.retro .links{gap:7px}.retro .links a{font-size:.88rem;padding:9px}.retro #dock{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;padding:5px 6px calc(6px + env(safe-area-inset-bottom))}#dock a{font-size:.85rem;text-align:center;padding:7px 1px}#dock a:nth-child(5){grid-column:span 2}.retro body{padding-bottom:calc(104px + env(safe-area-inset-bottom))}.retro header{flex-wrap:nowrap}.retro summary{letter-spacing:-.05em}}
+@media(max-width:380px){header{gap:6px}.logo{font-size:1.25rem;gap:4px}.logo span{font-size:1rem}.tools{gap:4px}#mode{padding:5px}#command{width:70px}}
+#story,.retro .hero>div:first-child>p,.retro .hero .location,.retro .hero h1 br,.retro .hero .cursor{display:none}
+.retro .hero h1{font-size:clamp(2rem,4vw,3.8rem);line-height:1.14;margin:0;letter-spacing:-.055em}
+.retro .role{font-size:1.18rem}
+.retro .hero{padding:36px 0;grid-template-columns:52% 44%}
+.retro .hero>div:first-child{display:flex;flex-direction:column;min-width:0}
+.retro .hero .links{order:5;margin-top:18px}
+.retro #story{display:block;background:#020b04;border:1px solid var(--edge);margin-top:20px}
+.playbar{display:flex;align-items:center;padding:4px 10px;background:var(--panel);border-bottom:1px solid var(--edge);gap:2px;font-size:.9rem}
+#part{margin-right:auto;color:var(--muted)}
+.playbar button{background:none;border:1px solid transparent;color:var(--accent);padding:6px 8px}
+.playbar button:hover{border-color:var(--accent)}
+.transcript{padding:14px 16px;min-height:178px}
+.typed{color:var(--accent);overflow-wrap:anywhere}
+.writing:after{content:'▮'}
+#reply{margin-top:8px;line-height:1.5;font-size:1rem}
+#folders{visibility:hidden;padding:0 16px 14px}
+#folders small{text-transform:none;letter-spacing:0}
+#folders div{display:flex;flex-wrap:wrap;gap:2px 16px;margin-top:4px}
+#folders a{color:var(--accent);padding:3px 0;font-size:.96rem}
+#folders a:hover,#folders a:focus{background:var(--accent);color:var(--paper)}
+.retro #shell{margin-top:0;border-top:0;max-width:none}
+@media(max-width:800px){.retro .hero{padding:20px 0}.retro .hero h1{font-size:clamp(1.6rem,7.9vw,3rem)}.retro #story{margin-top:12px}.playbar{padding:4px}.playbar button{padding:6px}.transcript{min-height:222px;padding:10px 12px}.typed{font-size:.92rem}#folders{padding:0 12px 10px}#folders div{gap:1px 10px}#folders a{font-size:.88rem}}
+.playbar{flex-wrap:wrap}@media(max-width:420px){.playbar{font-size:.82rem;gap:0}.playbar button{padding:8px 5px}}
